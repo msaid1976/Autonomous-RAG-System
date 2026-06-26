@@ -1,0 +1,7 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "autonomous_rag_system": "./autonomous_rag_system.py:graph"
+  },
+  "env": "./.env"
+}

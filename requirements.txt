@@ -1,0 +1,17 @@
+langchain
+langgraph
+langchain-core
+langchain-community
+langchain-tavily
+python-dotenv
+langchain-openai
+langchain-groq
+langchain-huggingface
+arxiv
+wikipedia
+langgraph-cli[inmem]
+faiss-cpu
+pymupdf
+sentence-transformers
+youtube-transcript-api
+streamlit
